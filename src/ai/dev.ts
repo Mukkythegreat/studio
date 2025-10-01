@@ -3,5 +3,4 @@
 import { config } from 'dotenv';
 config();
 
-import { ai } from './genkit';
 import './ai-troubleshooting';

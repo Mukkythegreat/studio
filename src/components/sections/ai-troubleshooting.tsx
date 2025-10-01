@@ -1,7 +1,6 @@
 'use client';
 
-import { useState, useMemo } from 'react';
-import { useStreamFlow } from '@genkit-ai/next/client';
+import { useState } from 'react';
 import { aiTroubleshoot, AiTroubleshootOutput } from '@/ai/ai-troubleshooting';
 import { Bot, Loader2, Sparkles } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -23,30 +22,25 @@ const systemTypes = [
 export default function AiTroubleshooting() {
   const [issueDescription, setIssueDescription] = useState('');
   const [systemType, setSystemType] = useState('');
-  const { inProgress, data, start } = useStreamFlow(aiTroubleshoot);
+  const [inProgress, setInProgress] = useState(false);
+  const [displayResponse, setDisplayResponse] = useState<AiTroubleshootOutput | null>(null);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!issueDescription.trim() || !systemType || inProgress) return;
-    start({ issueDescription, systemType });
+    setInProgress(true);
+    setDisplayResponse(null);
+    try {
+      const result = await aiTroubleshoot({ issueDescription, systemType });
+      setDisplayResponse(result);
+    } catch (error) {
+        console.error("Error fetching AI troubleshoot response:", error);
+        // Optionally, show an error message to the user
+    } finally {
+        setInProgress(false);
+    }
   };
   
-  const displayResponse = useMemo(() => {
-    if (!data) {
-      return null;
-    }
-    // The 'data' from useStreamFlow is an array of all the chunks received so far.
-    // We need to reduce them into a single object.
-    return data.reduce((acc, curr) => {
-      // Each chunk 'curr' can be a partial object. We merge them.
-      return {
-        diagnosis: (acc.diagnosis || "") + (curr.diagnosis || ""),
-        suggestedSolutions: (acc.suggestedSolutions || "") + (curr.suggestedSolutions || ""),
-        professionalAssistanceRecommended: curr.professionalAssistanceRecommended ?? acc.professionalAssistanceRecommended,
-      }
-    }, {} as AiTroubleshootOutput)
-  }, [data]);
-
   const renderSolutions = (solutions: string) => {
     return solutions.split('\n').map((line, index) => {
         // Simple check to add some margin to numbered list items

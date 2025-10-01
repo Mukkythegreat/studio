@@ -33,33 +33,21 @@ export type AiTroubleshootOutput = z.infer<typeof AiTroubleshootOutputSchema>;
 export async function aiTroubleshoot(
   input: AiTroubleshootInput
 ): Promise<AiTroubleshootOutput> {
-  return aiTroubleshootFlow(input);
-}
-
-const prompt = ai.definePrompt({
-  name: 'aiTroubleshootPrompt',
-  input: {schema: AiTroubleshootInputSchema},
-  output: {schema: AiTroubleshootOutputSchema},
-  prompt: `You are an expert troubleshooter for various home and industrial systems.
+  const { output } = await ai.generate({
+    prompt: `You are an expert troubleshooter for various home and industrial systems.
 
 You will use the provided information about the system type and issue description to diagnose the problem and suggest solutions.
 
-System Type: {{{systemType}}}
-Issue Description: {{{issueDescription}}}
+System Type: ${input.systemType}
+Issue Description: ${input.issueDescription}
 
 Based on the issue, determine if professional assistance is recommended.
 
 Respond in a clear and concise manner.`,
-});
-
-const aiTroubleshootFlow = ai.defineFlow(
-  {
-    name: 'aiTroubleshootFlow',
-    inputSchema: AiTroubleshootInputSchema,
-    outputSchema: AiTroubleshootOutputSchema,
-  },
-  async input => {
-    const {output} = await prompt(input);
-    return output!;
-  }
-);
+    model: 'googleai/gemini-1.5-flash-latest',
+    output: {
+      schema: AiTroubleshootOutputSchema,
+    },
+  });
+  return output!;
+}
