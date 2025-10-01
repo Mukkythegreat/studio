@@ -23,7 +23,7 @@ const systemTypes = [
 export default function AiTroubleshooting() {
   const [issueDescription, setIssueDescription] = useState('');
   const [systemType, setSystemType] = useState('');
-  const { inProgress, data: response, start } = useStreamFlow(aiTroubleshoot);
+  const { inProgress, data, start } = useStreamFlow(aiTroubleshoot);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -32,17 +32,17 @@ export default function AiTroubleshooting() {
   };
   
   const displayResponse = useMemo(() => {
-    if (!response) {
+    if (!data) {
       return null;
     }
-    return response.reduce((acc, curr) => {
+    return data.reduce((acc, curr) => {
       return {
         diagnosis: (acc.diagnosis || "") + (curr.diagnosis || ""),
         suggestedSolutions: (acc.suggestedSolutions || "") + (curr.suggestedSolutions || ""),
         professionalAssistanceRecommended: curr.professionalAssistanceRecommended ?? acc.professionalAssistanceRecommended,
       }
     }, {} as AiTroubleshootOutput)
-  }, [response]);
+  }, [data]);
 
   const renderSolutions = (solutions: string) => {
     return solutions.split('\n').map((line, index) => {
