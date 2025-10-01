@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Hero image showing a modern smart home interior",
+      "imageUrl": "https://images.unsplash.com/photo-1659720879268-818dea77efaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2Rlcm4lMjBob21lfGVufDB8fHx8MTc1OTI4NzgwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern home"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Solar panels on a roof",
+      "imageUrl": "https://images.unsplash.com/photo-1668097613572-40b7c11c8727?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzb2xhciUyMHBhbmVsc3xlbnwwfHx8fDE3NTkzNTU1NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "solar panels"
+    },
+    {
+      "id": "gallery-2",
+      "description": "CCTV camera installed on a wall",
+      "imageUrl": "https://images.unsplash.com/photo-1530151928300-3864d0e5d178?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzZWN1cml0eSUyMGNhbWVyYXxlbnwwfHx8fDE3NTkzMzAwODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "security camera"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A modern air conditioning unit",
+      "imageUrl": "https://images.unsplash.com/photo-1718203862467-c33159fdc504?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhaXIlMjBjb25kaXRpb25lcnxlbnwwfHx8fDE3NTkyNzQyODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "air conditioner"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Smart home dashboard on a tablet",
+      "imageUrl": "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzbWFydCUyMGhvbWV8ZW58MHx8fHwxNzU5Mjc3MjQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart home"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Electrician working on a circuit board",
+      "imageUrl": "https://images.unsplash.com/photo-1676630444903-163fe485c5d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxlbGVjdHJpY2lhbiUyMHdvcmtpbmd8ZW58MHx8fHwxNzU5MzAwMjIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "electrician working"
+    },
+    {
+      "id": "gallery-6",
+      "description": "DSTV satellite dish installation",
+      "imageUrl": "https://images.unsplash.com/photo-1511183436981-723dfccbbb8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2F0ZWxsaXRlJTIwZGlzaHxlbnwwfHx8fDE3NTkzNTc0ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "satellite dish"
+    },
+    {
+      "id": "review-avatar-1",
+      "description": "Avatar for customer 1",
+      "imageUrl": "https://images.unsplash.com/photo-1590086782792-42dd2350140d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTkzMDY0NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "review-avatar-2",
+      "description": "Avatar for customer 2",
+      "imageUrl": "https://images.unsplash.com/photo-1535643302794-19c3804b874b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTkzMDY0NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "review-avatar-3",
+      "description": "Avatar for customer 3",
+      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTkzMDY0NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
 }
