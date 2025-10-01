@@ -2,29 +2,55 @@
 
 import { useState } from 'react';
 import { useFlow } from '@genkit-ai/next/client';
-import { troubleshootFlow } from '@/ai/flows/troubleshoot';
+import { aiTroubleshoot, AiTroubleshootOutput } from '@/ai/ai-troubleshooting';
 import { Bot, Loader2, Sparkles } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
+
+const systemTypes = [
+    "Solar/Inverter",
+    "CCTV",
+    "Electrical Wiring",
+    "Smart Home Automation",
+    "DSTV",
+    "Air Conditioners",
+    "Access Control & Intercom",
+];
+
 
 export default function AiTroubleshooting() {
-  const [problem, setProblem] = useState('');
-  const [response, setResponse] = useState('');
-  const [troubleshoot, { inProgress }] = useFlow(troubleshootFlow);
+  const [issueDescription, setIssueDescription] = useState('');
+  const [systemType, setSystemType] = useState('');
+  const [response, setResponse] = useState<AiTroubleshootOutput | null>(null);
+  const [troubleshoot, { inProgress }] = useFlow(aiTroubleshoot);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!problem.trim() || inProgress) return;
-    setResponse('');
+    if (!issueDescription.trim() || !systemType || inProgress) return;
+    setResponse(null);
     try {
-      const result = await troubleshoot(problem);
+      const result = await troubleshoot({ issueDescription, systemType });
       setResponse(result);
     } catch (error) {
       console.error(error);
-      setResponse("Sorry, I couldn't get troubleshooting advice at this moment. Please try again later.");
+      setResponse({
+          diagnosis: "Sorry, I couldn't get troubleshooting advice at this moment. Please try again later.",
+          suggestedSolutions: "Please check your connection and try again.",
+          professionalAssistanceRecommended: true,
+      });
     }
   };
+
+  const renderSolutions = (solutions: string) => {
+    return solutions.split('\n').map((line, index) => {
+        if (line.match(/^\d+\./)) {
+            return <p key={index} className="mb-2">{line}</p>;
+        }
+        return <p key={index}>{line}</p>;
+    });
+  }
 
   return (
     <section id="troubleshooting" className="bg-card py-16 md:py-24">
@@ -48,14 +74,26 @@ export default function AiTroubleshooting() {
             </CardHeader>
             <CardContent>
               <form onSubmit={handleSubmit} className="grid gap-4">
+                <Select onValueChange={setSystemType} value={systemType} disabled={inProgress}>
+                    <SelectTrigger>
+                        <SelectValue placeholder="Select a system type" />
+                    </SelectTrigger>
+                    <SelectContent>
+                        {systemTypes.map((type) => (
+                            <SelectItem key={type} value={type}>
+                                {type}
+                            </SelectItem>
+                        ))}
+                    </SelectContent>
+                </Select>
                 <Textarea
                   placeholder="e.g., 'My solar inverter is beeping constantly' or 'My security camera feed is black.'"
-                  value={problem}
-                  onChange={(e) => setProblem(e.target.value)}
+                  value={issueDescription}
+                  onChange={(e) => setIssueDescription(e.target.value)}
                   rows={3}
-                  disabled={inProgress}
+                  disabled={inProgress || !systemType}
                 />
-                <Button type="submit" disabled={inProgress || !problem.trim()} className="w-full sm:w-auto self-start">
+                <Button type="submit" disabled={inProgress || !issueDescription.trim() || !systemType} className="w-full sm:w-auto self-start">
                   {inProgress ? (
                     <>
                       <Loader2 className="mr-2 h-4 w-4 animate-spin" />
@@ -89,7 +127,21 @@ export default function AiTroubleshooting() {
                     </div>
                     <div className="prose prose-sm max-w-none text-foreground dark:prose-invert">
                         <p className="font-semibold text-primary">E-World AI Assistant says:</p>
-                        <div dangerouslySetInnerHTML={{ __html: response.replace(/\n/g, '<br />') }}/>
+                        <div className="space-y-4">
+                            <div>
+                                <h4 className="font-semibold">Diagnosis:</h4>
+                                <p>{response.diagnosis}</p>
+                            </div>
+                             <div>
+                                <h4 className="font-semibold">Suggested Solutions:</h4>
+                                <div>{renderSolutions(response.suggestedSolutions)}</div>
+                            </div>
+                            {response.professionalAssistanceRecommended && (
+                               <div className="rounded-md border border-amber-500 bg-amber-50 p-4 text-amber-800 dark:bg-amber-950 dark:text-amber-300">
+                                <p className="font-semibold">Professional assistance is recommended for this issue.</p>
+                               </div>
+                            )}
+                        </div>
                     </div>
                   </div>
                 </div>
