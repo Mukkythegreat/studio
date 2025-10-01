@@ -4,7 +4,6 @@ import Hero from "@/components/sections/hero";
 import ServiceListings from "@/components/sections/service-listings";
 import ImageGallery from "@/components/sections/image-gallery";
 import CustomerReviews from "@/components/sections/customer-reviews";
-import AiTroubleshooting from "@/components/sections/ai-troubleshooting";
 import ServiceRequest from "@/components/sections/service-request";
 
 export default function Home() {
@@ -16,7 +15,6 @@ export default function Home() {
         <ServiceListings />
         <ImageGallery />
         <CustomerReviews />
-        <AiTroubleshooting />
         <ServiceRequest />
       </main>
       <Footer />

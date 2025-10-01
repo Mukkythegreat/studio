@@ -15,7 +15,6 @@ const navLinks = [
   { href: '#services', label: 'Services' },
   { href: '#gallery', label: 'Gallery' },
   { href: '#reviews', label: 'Reviews' },
-  { href: '#troubleshooting', label: 'AI Helper' },
   { href: '#contact', label: 'Contact' },
 ];
 

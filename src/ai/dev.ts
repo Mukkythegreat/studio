@@ -2,5 +2,3 @@
 // It is not used in production.
 import { config } from 'dotenv';
 config();
-
-import './ai-troubleshooting';

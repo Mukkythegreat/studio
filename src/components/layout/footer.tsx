@@ -40,7 +40,6 @@ export default function Footer() {
           <div className="flex flex-col gap-3">
             <h3 className="font-headline font-semibold">Support</h3>
             <Link href="#contact" className="text-sm text-muted-foreground hover:text-foreground">Contact</Link>
-            <Link href="#troubleshooting" className="text-sm text-muted-foreground hover:text-foreground">AI Helper</Link>
             <Link href="#" className="text-sm text-muted-foreground hover:text-foreground">FAQs</Link>
           </div>
         </div>
