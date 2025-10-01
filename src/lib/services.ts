@@ -1,4 +1,4 @@
-import { SolarPanel, Camera, Tv, AirVent, Zap, Home, KeyRound } from "lucide-react";
+import { Sun, Camera, Tv, AirVent, Zap, Home, KeyRound } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 export type Service = {
@@ -11,7 +11,7 @@ export const services: Service[] = [
   {
     title: "Solar & Inverter",
     description: "Expert installation and repair of solar panels and inverter systems for clean, reliable energy.",
-    icon: SolarPanel,
+    icon: Sun,
   },
   {
     title: "CCTV Installation",

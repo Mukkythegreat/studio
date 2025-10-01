@@ -1,7 +1,7 @@
 'use client';
 
-import { useState } from 'react';
-import { useFlow } from '@genkit-ai/next/client';
+import { useState, useMemo } from 'react';
+import { useStreamFlow } from '@genkit-ai/next/client';
 import { aiTroubleshoot, AiTroubleshootOutput } from '@/ai/ai-troubleshooting';
 import { Bot, Loader2, Sparkles } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -23,25 +23,26 @@ const systemTypes = [
 export default function AiTroubleshooting() {
   const [issueDescription, setIssueDescription] = useState('');
   const [systemType, setSystemType] = useState('');
-  const [response, setResponse] = useState<AiTroubleshootOutput | null>(null);
-  const [troubleshoot, { inProgress }] = useFlow(aiTroubleshoot);
+  const { inProgress, data: response, start } = useStreamFlow(aiTroubleshoot);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!issueDescription.trim() || !systemType || inProgress) return;
-    setResponse(null);
-    try {
-      const result = await troubleshoot({ issueDescription, systemType });
-      setResponse(result);
-    } catch (error) {
-      console.error(error);
-      setResponse({
-          diagnosis: "Sorry, I couldn't get troubleshooting advice at this moment. Please try again later.",
-          suggestedSolutions: "Please check your connection and try again.",
-          professionalAssistanceRecommended: true,
-      });
-    }
+    start({ issueDescription, systemType });
   };
+  
+  const displayResponse = useMemo(() => {
+    if (!response) {
+      return null;
+    }
+    return response.reduce((acc, curr) => {
+      return {
+        diagnosis: (acc.diagnosis || "") + (curr.diagnosis || ""),
+        suggestedSolutions: (acc.suggestedSolutions || "") + (curr.suggestedSolutions || ""),
+        professionalAssistanceRecommended: curr.professionalAssistanceRecommended ?? acc.professionalAssistanceRecommended,
+      }
+    }, {} as AiTroubleshootOutput)
+  }, [response]);
 
   const renderSolutions = (solutions: string) => {
     return solutions.split('\n').map((line, index) => {
@@ -105,7 +106,7 @@ export default function AiTroubleshooting() {
                 </Button>
               </form>
 
-              {inProgress && !response && (
+              {inProgress && !displayResponse && (
                  <div className="mt-6 rounded-lg border bg-background p-4">
                     <div className="flex items-start gap-4">
                         <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground">
@@ -119,7 +120,7 @@ export default function AiTroubleshooting() {
                 </div>
               )}
 
-              {response && (
+              {displayResponse && (
                 <div className="mt-6 rounded-lg border bg-background p-4">
                   <div className="flex items-start gap-4">
                     <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground">
@@ -130,13 +131,13 @@ export default function AiTroubleshooting() {
                         <div className="space-y-4">
                             <div>
                                 <h4 className="font-semibold">Diagnosis:</h4>
-                                <p>{response.diagnosis}</p>
+                                <p>{displayResponse.diagnosis}</p>
                             </div>
                              <div>
                                 <h4 className="font-semibold">Suggested Solutions:</h4>
-                                <div>{renderSolutions(response.suggestedSolutions)}</div>
+                                <div>{displayResponse.suggestedSolutions && renderSolutions(displayResponse.suggestedSolutions)}</div>
                             </div>
-                            {response.professionalAssistanceRecommended && (
+                            {displayResponse.professionalAssistanceRecommended && (
                                <div className="rounded-md border border-amber-500 bg-amber-50 p-4 text-amber-800 dark:bg-amber-950 dark:text-amber-300">
                                 <p className="font-semibold">Professional assistance is recommended for this issue.</p>
                                </div>
