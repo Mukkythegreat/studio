@@ -28,6 +28,18 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'fouanistore.com',
+        port: '',
+        pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'salva.ams3.cdn.digitaloceanspaces.com',
+        port: '',
+        pathname: '/**',
+      }
     ],
   },
 };
