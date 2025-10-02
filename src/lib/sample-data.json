@@ -1,20 +1,530 @@
 [
   {
-    "id": 1,
-    "product": "Laptop",
-    "category": "Electronics",
-    "stock": 15
+    "Product Name": "Hisense TV ULED 75 Inch U8N 4K Smart",
+    "Product URL": "https://fouanistore.com/product/728?hisense-tv-uled-75-inch-u8n-4k-smart",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fb%2Fb5bb0c57-38b0-4a28-b8c0-64c2bc83fab0%2Fimage.webp%3F_dc%3D1758798904&w=3840&q=75",
+    "Price (NGN)": "2289000",
+    "Product Description": "Mini-LED PRO, 144Hz Game Mode PRO, 2.1.2 Multi-Channel Surround, Quantum Dot...",
+    "Availability": "In Stock"
   },
   {
-    "id": 2,
-    "product": "Coffee Mug",
-    "category": "Kitchenware",
-    "stock": 120
+    "Product Name": "Hisense TV 55 Inch UHD 4K Smart",
+    "Product URL": "https://fouanistore.com/product/718?hisense-tv-55-inch-uhd-4k-smart",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F8%2F818a542c-bcc4-45f6-9a64-93f12b025d08%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "547600",
+    "Product Description": "",
+    "Availability": "In Stock"
   },
   {
-    "id": 3,
-    "product": "Desk Chair",
-    "category": "Furniture",
-    "stock": 35
+    "Product Name": "Hisense Split AC 1.5 HP Inverter",
+    "Product URL": "https://fouanistore.com/product/373?hisense-split-ac-1-5-hp-inverter",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fa%2Fa91edb91-3224-418b-b476-fe9264da8df2%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "418900",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense Chest Freezer 198L (FC260)",
+    "Product URL": "https://fouanistore.com/product/202?hisense-chest-freezer-198l-fc260",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fd%2Fd9c41019-6977-446f-9c50-c991321f1d7e%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "308000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense TV UHD 50 Inch A6N 4K Smart",
+    "Product URL": "https://fouanistore.com/product/617?hisense-tv-uhd-50-inch-a6n-4k-smart",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fe%2Febef629d-aa87-402b-8c09-690a96c0419c%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "476000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "LG Home Theater System 1000W 4.2CH (LHD675)",
+    "Product URL": "https://fouanistore.com/product/475?lg-home-theater-system-1000w-4-2ch-lhd675",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fe%2Fee5e546d-1aac-458a-93ea-dca4172649d8%2Fthumb.webp%3F_dc%3D1759223343&w=3840&q=75",
+    "Price (NGN)": "374000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "LG TV UHD 50 Inch UT73 4K Smart TV AI Magic remote HDR10 webOS24",
+    "Product URL": "https://fouanistore.com/product/809?lg-tv-uhd-50-inch-ut73-4k-smart-tv-ai-magic-remote-hdr10-webos24",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F9%2F934346da-a07b-49e1-9bb9-e321e52cea8b%2Fthumb.webp%3F_dc%3D1759313105&w=3840&q=75",
+    "Price (NGN)": "539000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Maxi Gas Cooker 50x50 CM (4) Burners Black & Grey (BASIC)",
+    "Product URL": "https://fouanistore.com/product/366?maxi-gas-cooker-50x50-cm-4-burners-black-grey-basic",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Ff%2Ffa5d1032-924f-4e9a-80fa-71215fc0bb6f%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "174000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "LG Split AC 1.5 HP Dual Inverter with Gen-mode",
+    "Product URL": "https://fouanistore.com/product/542?lg-split-ac-1-5-hp-dual-inverter-with-gen-mode",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F5%2F574205d0-6a53-49b9-b993-63d959d3e608%2Fthumb.webp%3F_dc%3D1758966962&w=3840&q=75",
+    "Price (NGN)": "558000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "LG TV FHD 43 Inch LR600 Smart",
+    "Product URL": "https://fouanistore.com/product/784?lg-tv-fhd-43-inch-lr600-smart",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Ff%2Ff9ec68aa-9069-4972-916f-1ef297502d6c%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "375000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense Top Freezer Refrigerator 154L (200DR)",
+    "Product URL": "https://fouanistore.com/product/130?hisense-top-freezer-refrigerator-154l-200dr",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fc%2Fcff16bc9-9894-45f1-a8c6-acc9c452d529%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "329000",
+    "Product Description": "",
+    "Availability": "Sold Out"
+  },
+  {
+    "Product Name": "LG TV UHD 65 Inch UT73 4K Smart TV AI Magic Remote webOS24",
+    "Product URL": "https://fouanistore.com/product/783?lg-tv-uhd-65-inch-ut73-4k-smart-tv-ai-magic-remote-webos24",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fc%2Fc7c9c8a8-fc5a-4c87-b0a3-7280f2d11e06%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "895000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Maxi Paladio TV Stand 136CM (Off White)",
+    "Product URL": "https://fouanistore.com/product/662?maxi-paladio-tv-stand-136cm-off-white",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F8%2F8b0a2a14-0048-4de3-8aad-95b525b35860%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "82900",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "LG TV NanoCell 55 Inch NANO80 4K Smart TV AI Magic remote HDR10 webOS24",
+    "Product URL": "https://fouanistore.com/product/789?lg-tv-nanocell-55-inch-nano80-4k-smart-tv-ai-magic-remote-hdr10-webos24",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Ff%2Ff785e725-63e6-4741-9ec6-1e426142e8ea%2Fthumb.webp%3F_dc%3D1759310882&w=3840&q=75",
+    "Price (NGN)": "711000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "LG Single Door Refrigerator 199L (GN-Y331SLBB/SLSR)",
+    "Product URL": "https://fouanistore.com/product/139?lg-single-door-refrigerator-199l-gn-y331slbb-slsr",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fb%2Fb6fb0dd6-c28e-48f1-8b86-6e20361d63b8%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "379000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Maxi Gas Cooker 60x90 CM (4+2) Burners Black & Grey",
+    "Product URL": "https://fouanistore.com/product/375?maxi-gas-cooker-60x90-cm-4-2-burners-black-grey",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F8%2F80bbd9fd-2a6f-47d1-bba2-4112d4b27a3f%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "445000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense FC250SH 189L Chest Freezer",
+    "Product URL": "https://fouanistore.com/product/205?hisense-fc250sh-189l-chest-freezer",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fd%2Fd6d871d6-6977-49dd-9268-eddb176b7899%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "346000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense Micro Hi-Fi System 50W (HA120)",
+    "Product URL": "https://fouanistore.com/product/261?hisense-micro-hi-fi-system-50w-ha120",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F2%2F228616eb-f6e5-446e-8bdb-24e0bfb35f49%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "120800",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "LG Top Freezer Refrigerator 438L (GL-C502HLCL)",
+    "Product URL": "https://fouanistore.com/product/104?lg-top-freezer-refrigerator-438l-gl-c502hlcl",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F1%2F1ea8033f-0ef4-40a5-9b09-712b19896ab2%2Fthumb.webp%3F_dc%3D1758791882&w=3840&q=75",
+    "Price (NGN)": "929000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "LG Top Freezer Refrigerator 219L (GV-B212PLGB)",
+    "Product URL": "https://fouanistore.com/product/160?lg-top-freezer-refrigerator-219l-gv-b212plgb",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fc%2Fc89517a0-a384-42fd-ae42-755ba1f16d38%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "539000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Maxi Water Dispenser with Bottom Fridge (1730S-B) 3-Faucets",
+    "Product URL": "https://fouanistore.com/product/625?maxi-water-dispenser-with-bottom-fridge-1730s-b-3-faucets",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F2%2F2f0f5f72-9a03-4e06-9caf-758cde081bbc%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "203600",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "LG Chest Freezer 280L (GCS315SQFG)",
+    "Product URL": "https://fouanistore.com/product/210?lg-chest-freezer-280l-gcs315sqfg",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F2%2F287ca7cb-ec6d-4a5a-b61c-89649d14774f%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "446800",
+    "Product Description": "",
+    "Availability": "Sold Out"
+  },
+  {
+    "Product Name": "Hisense SxS Refrigerator 634L (87WS-RC)",
+    "Product URL": "https://fouanistore.com/product/92?hisense-sxs-refrigerator-634l-87ws-rc",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fd%2Fd88a21b7-1752-4868-b2e7-79e67b295c72%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "1064000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "LG Top Load Twin Tub 7KG (P861RONT) Washing Machine",
+    "Product URL": "https://fouanistore.com/product/751?lg-top-load-twin-tub-7kg-p861ront-washing-machine",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F3%2F35c2d29a-327e-4f68-93c1-3c218f1dc3b9%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "218400",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense Top Load 11KG (WSRB113) Washing Machine",
+    "Product URL": "https://fouanistore.com/product/68?hisense-top-load-11kg-wsrb113-washing-machine",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F2%2F2f541200-2cee-492a-a21e-cf1fb4720ed3%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "249000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "LG Front Load 10.5KG (F4V3RYP6JE) Washing Machine",
+    "Product URL": "https://fouanistore.com/product/43?lg-front-load-10-5kg-f4v3ryp6je-washing-machine",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fa%2Fa6d51693-4214-42d7-8e6a-c83addc381bb%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "669000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense Front Load 8KG (WFQP8014T) Washing Machine",
+    "Product URL": "https://fouanistore.com/product/46?hisense-front-load-8kg-wfqp8014t-washing-machine",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fb%2Fb303c702-b420-48c0-bd04-9074f81c94e5%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "429000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense Microwave 20L 700W (H20MOWS10)",
+    "Product URL": "https://fouanistore.com/product/231?hisense-microwave-20l-700w-h20mows10",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F8%2F8e29e2a2-ab7f-4263-b8b6-8b074afa11e7%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "81000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "LG Microwave 25L 1000W (MS2595CIS)",
+    "Product URL": "https://fouanistore.com/product/223?lg-microwave-25l-1000w-ms2595cis",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F0%2F0f013d9f-341e-45b5-b5f3-55278e10f49e%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "175400",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense Microwave 26L 800W (H26MOS5H)",
+    "Product URL": "https://fouanistore.com/product/674?hisense-microwave-26l-800w-h26mos5h",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fd%2Fdc6dadc2-2dc4-4a1c-8bda-6e592023cbc3%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "123000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense TV UHD 58 Inch A6N 4K Smart",
+    "Product URL": "https://fouanistore.com/product/721?hisense-tv-uhd-58-inch-a6n-4k-smart",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F8%2F8ba44461-c321-4e8b-858f-defabd4c8473%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "579000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "LG TV QNED 55 Inch QNED80T6B 4K Smart",
+    "Product URL": "https://fouanistore.com/product/763?lg-tv-qned-55-inch-qned80t6b-4k-smart",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F5%2F54cc92a0-b18d-40bb-8bb4-2b81ef4a2c33%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "949000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense Floor Standing AC 2.0 HP Normal",
+    "Product URL": "https://fouanistore.com/product/432?hisense-floor-standing-ac-2-0-hp-normal",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F3%2F315b097a-1495-411c-86f4-a096736c55e9%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "728000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "JA Solar 605W Bifacial N-Type Solar Panel",
+    "Product URL": "https://fouanistore.com/product/820?ja-solar-605w-bifacial-n-type-solar-panel",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F4%2F4d9e3f1a-80c6-41d4-bc4b-887e512b2d97%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "123200",
+    "Product Description": "",
+    "Availability": "Sold Out"
+  },
+  {
+    "Product Name": "ZN 590W Bifacial N-Type Solar Panel",
+    "Product URL": "https://fouanistore.com/product/825?zn-590w-bifacial-n-type-solar-panel",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fe%2Fe971d63a-31c1-4d38-8f98-a55882db123b%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "105900",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "ZN 630W Bifacial N-Type Solar Panel",
+    "Product URL": "https://fouanistore.com/product/827?zn-630w-bifacial-n-type-solar-panel",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F0%2F04d79241-81f6-414b-afc8-649b99b32fde%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "119900",
+    "Product Description": "",
+    "Availability": "Sold Out"
+  },
+  {
+    "Product Name": "Growatt Hybrid Inverter SPF | ES Series | 5kW 48V (5000ES)",
+    "Product URL": "https://fouanistore.com/product/551?growatt-hybrid-inverter-spf-es-series-5kw-48v-5000es",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fd%2Fdbdc768e-f9db-4e62-8412-f2e4eb706adc%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "532000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Growatt Hybrid Inverter SPF | HVM Series | 3kW 24V (3000TL-HVM-24)",
+    "Product URL": "https://fouanistore.com/product/694?growatt-hybrid-inverter-spf-hvm-series-3kw-24v-3000tl-hvm-24",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F0%2F07ad4348-2a84-4f88-b1aa-4cc45a082962%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "403200",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Growatt SIM 6000 ES Future-H Series 6KW Inverter + 10kWh Battery",
+    "Product URL": "https://fouanistore.com/product/764?growatt-sim-6000-es-future-h-series-6kw-inverter-10kwh-battery",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fe%2Fe6d086ab-92d0-4701-a47c-bd6b8064297c%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "3001600",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Growatt Low Voltage LiFePO4 Battery 5.5kWH (HOPE_5.5L-A1)",
+    "Product URL": "https://fouanistore.com/product/693?growatt-low-voltage-lifepo4-battery-5-5kwh-hope-5-5l-a1",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F0%2F00f0bcb1-d621-4441-9eba-fb166f8c3766%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "1176000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Huawei Power-M 5kW Power Module Inverter + 10kWh Battery",
+    "Product URL": "https://fouanistore.com/product/494?huawei-power-m-5kw-power-module-inverter-10kwh-battery",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F1%2F1a7517c5-3cba-4261-9d97-ffb9427500c7%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "3568000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Huawei iSite Power 5KW Battery",
+    "Product URL": "https://fouanistore.com/product/512?huawei-isite-power-5kw-battery",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F4%2F459f05a0-4c84-4247-884d-58adbfdaa3dc%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "1232000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Huawei Power-M 2.5kW Power Module Inverter + 5kWh Battery",
+    "Product URL": "https://fouanistore.com/product/495?huawei-power-m-2-5kw-power-module-inverter-5kwh-battery",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F1%2F12d097d9-7566-4cf3-b980-0d051faea262%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "2336000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Pylontech UF5000 5.12 kWh Lithium Ion Battery",
+    "Product URL": "https://fouanistore.com/product/554?pylontech-uf5000-5-12-kwh-lithium-ion-battery",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F4%2F412c9dec-4fab-4b65-8577-3aa91d64b952%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "1204000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Deye Hybrid Inverter 8kW",
+    "Product URL": "https://fouanistore.com/product/688?deye-hybrid-inverter-8kw",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F4%2F44404d70-9fe1-490c-af25-1c7494ddb0fc%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "2559200",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Deye Hybrid Inverter 12kW",
+    "Product URL": "https://fouanistore.com/product/686?deye-hybrid-inverter-12kw",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F2%2F25f41983-2905-486e-84b1-0b386c2826f1%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "2940000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Deye HV Battery 3U-Rack",
+    "Product URL": "https://fouanistore.com/product/689?deye-hv-battery-3u-rack",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F6%2F60b6a303-8932-46a4-a873-cf584164e458%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "504000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Maxi Standing Fan 20 inch White (50-12P)",
+    "Product URL": "https://fouanistore.com/product/263?maxi-standing-fan-20-inch-white-50-12p",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F2%2F29732e97-6821-487f-857a-808430da9907%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "49900",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Maxi Standing Fan 16 inch Black (40-19MR)",
+    "Product URL": "https://fouanistore.com/product/258?maxi-standing-fan-16-inch-black-40-19mr",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Ff%2Ff5cd7d0f-732d-4898-992c-cdaf3a7d484a%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "37000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense Ice Maker 12KG/24h 1000mL water tank (ICM1263)",
+    "Product URL": "https://fouanistore.com/product/330?hisense-ice-maker-12kg-24h-1000ml-water-tank-icm1263",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fa%2Fadb86427-00f7-438f-a02e-480cc4b25ffe%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "91900",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense Air Fryer 8L 2700W Dual Basket (H08BK2S1)",
+    "Product URL": "https://fouanistore.com/product/671?hisense-air-fryer-8l-2700w-dual-basket-h08bk2s1",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F5%2F583c45a3-a43a-40d6-a359-5a024ed1f700%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "119000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense Blender 500W 1.5L White (H15TBWES1)",
+    "Product URL": "https://fouanistore.com/product/676?hisense-blender-500w-1-5l-white-h15tbwes1",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F6%2F6ee903e6-19c8-4a39-ad16-809806edcc9a%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "32000",
+    "Product Description": "",
+    "Availability": "Sold Out"
+  },
+  {
+    "Product Name": "Hisense Kettle 1.7L Stainless Steel 2200W (H17KSSS1)",
+    "Product URL": "https://fouanistore.com/product/679?hisense-kettle-1-7l-stainless-steel-2200w-h17ksss1",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fe%2Fe3b08a65-0ff8-4827-b171-515edaecc608%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "27000",
+    "Product Description": "",
+    "Availability": "Sold Out"
+  },
+  {
+    "Product Name": "Maxi UPS 1.2KVA LED Version",
+    "Product URL": "https://fouanistore.com/product/703?maxi-ups-1-2kva-led-version",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F3%2F300044f8-98ea-48c3-bc4f-77fe1c6e70a7%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "78000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Maxi UPS 800VA LED Version",
+    "Product URL": "https://fouanistore.com/product/706?maxi-ups-800va-led-version",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Ff%2Ff68f2ab7-2175-40f9-b6b3-1ed24b3443f6%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "47500",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Maxi Air Purifier 22 Watts Hepa Filter",
+    "Product URL": "https://fouanistore.com/product/300?maxi-air-purifier-22-watts-hepa-filter",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F2%2F2cdc7cf4-26b9-4731-9b1b-3e41ed857732%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "79900",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Maxi Coffee Maker 1500 W Black (D1501W1)",
+    "Product URL": "https://fouanistore.com/product/257?maxi-coffee-maker-1500-w-black-d1501w1",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Ff%2Ff0e3f4a0-97b2-4869-bfa0-51758feb2853%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "33500",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Maxi Food Processor 1.5L 800W (MJ-FP60D1)",
+    "Product URL": "https://fouanistore.com/product/265?maxi-food-processor-1-5l-800w-mj-fp60d1",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F3%2F3373d7dc-9b78-4681-b0d4-685fd4890df5%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "74000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense Toaster 2 Slices 850W (T850XG)",
+    "Product URL": "https://fouanistore.com/product/680?hisense-toaster-2-slices-850w-t850xg",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F3%2F381ed6b9-d9fe-4979-b0e7-c5af09339150%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "36000",
+    "Product Description": "",
+    "Availability": "Sold Out"
+  },
+  {
+    "Product Name": "Maxi Hand Blender/Mixer 1200W (MJ-BH1201W)",
+    "Product URL": "https://fouanistore.com/product/681?maxi-hand-blender-mixer-1200w-mj-bh1201w",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F8%2F80969cf6-ff88-41cd-a5cd-2ec9f88f777b%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "55000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Hisense Air Fryer 5.2L 1500W (H06AFGY1S1)",
+    "Product URL": "https://fouanistore.com/product/622?hisense-air-fryer-5-2l-1500w-h06afgy1s1",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fa%2Fab551722-bdb7-4f73-bf52-7810685eda8a%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "72000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Maxi Induction Cooker 2100 Watts LED Display (RTS2057)",
+    "Product URL": "https://fouanistore.com/product/650?maxi-induction-cooker-2100-watts-led-display-rts2057",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fb%2Fba26e44c-3144-422f-85ff-34f1030063e1%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "49900",
+    "Product Description": "",
+    "Availability": "Sold Out"
+  },
+  {
+    "Product Name": "Maxi Kettle 1.7L White 2000W (SH17M301BA2)",
+    "Product URL": "https://fouanistore.com/product/250?maxi-kettle-1-7l-white-2000w-sh17m301ba2",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F4%2F43a949c2-f256-424e-aea5-2397f67ccd39%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "27000",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Maxi Kettle 1.7L Silver 2000W (17S30A2)",
+    "Product URL": "https://fouanistore.com/product/252?maxi-kettle-1-7l-silver-2000w-17s30a2",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2F5%2F5442edfc-54da-4c38-8df0-49044b7a85f1%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "26700",
+    "Product Description": "",
+    "Availability": "In Stock"
+  },
+  {
+    "Product Name": "Maxi Pressure Cooker 6 L 1000 Watts - CS6005W",
+    "Product URL": "https://fouanistore.com/product/275?maxi-pressure-cooker-6-l-1000-watts-cs6005w",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fa%2Fadbc4d57-f6af-4e79-a2dc-b26ff02373ab%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "89000",
+    "Product Description": "",
+    "Availability": "Sold Out"
+  },
+  {
+    "Product Name": "Maxi Hand Mixer 300W Black (HM0293)",
+    "Product URL": "https://fouanistore.com/product/313?maxi-hand-mixer-300w-black-hm0293",
+    "Product Image": "https://fouanistore.com/_next/image?url=https%3A%2F%2Fsalva.ams3.cdn.digitaloceanspaces.com%2Fproduction%2Ftenants%2Ffouani%2Fpicture%2Fd%2Fdffd6655-792f-4bc0-9944-c3565d8bcec5%2Fthumb.webp%3F_dc%3D1758118724&w=3840&q=75",
+    "Price (NGN)": "24900",
+    "Product Description": "",
+    "Availability": "Sold Out"
   }
 ]
