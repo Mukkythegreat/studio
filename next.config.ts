@@ -29,7 +29,7 @@ const nextConfig: NextConfig = {
         pathname: '/**',
       },
       {
-        protocol: 'https',
+        protocol: 'https,
         hostname: 'fouanistore.com',
         port: '',
         pathname: '/**',
@@ -42,6 +42,11 @@ const nextConfig: NextConfig = {
       }
     ],
   },
+  experimental: {
+    // This is to allow cross-origin requests in the development environment.
+    // The production build is not affected.
+    allowedDevOrigins: ["https://*.cloudworkstations.dev"],
+  }
 };
 
 export default nextConfig;
