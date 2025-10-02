@@ -5,6 +5,7 @@ import ServiceListings from "@/components/sections/service-listings";
 import ImageGallery from "@/components/sections/image-gallery";
 import CustomerReviews from "@/components/sections/customer-reviews";
 import ServiceRequest from "@/components/sections/service-request";
+import DataDisplay from "@/components/sections/data-display";
 
 export default function Home() {
   return (
@@ -13,6 +14,7 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <ServiceListings />
+        <DataDisplay />
         <ImageGallery />
         <CustomerReviews />
         <ServiceRequest />

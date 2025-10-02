@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "product": "Laptop",
+    "category": "Electronics",
+    "stock": 15
+  },
+  {
+    "id": 2,
+    "product": "Coffee Mug",
+    "category": "Kitchenware",
+    "stock": 120
+  },
+  {
+    "id": 3,
+    "product": "Desk Chair",
+    "category": "Furniture",
+    "stock": 35
+  }
+]
